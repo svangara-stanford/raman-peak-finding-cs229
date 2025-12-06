@@ -1,0 +1,4 @@
+method,spatial_smoothness_a1g_c,temporal_smoothness_a1g_c,spatial_smoothness_a1g_d,temporal_smoothness_a1g_d,spatial_smoothness_eg,temporal_smoothness_eg,spatial_smoothness_a1g_charged,temporal_smoothness_a1g_charged,spatial_smoothness_a1g_discharged,temporal_smoothness_a1g_discharged
+bayesian,10.583606158852946,10.326380594150173,8.926524345937157,8.834319254266454,9.482616372964653,9.30379022785413,,,,
+em,,,,,3.8523435811759112,3.003170368435846,6.317838240215373,3.6261380442717757,12.899510123283068,13.301708765651819
+nmf,,,,,2.041996585482291e-06,2.0042331932165705e-06,0.0,0.0,5.061888644355717e-06,5.040812777386411e-06

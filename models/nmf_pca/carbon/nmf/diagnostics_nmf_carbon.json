@@ -1,0 +1,19 @@
+{
+  "method": "nmf",
+  "region": "carbon",
+  "n_components": 6,
+  "input_len": 1024,
+  "n_samples": 102600,
+  "diagnostics": {
+    "reconstruction_mse": 0.007917973212897778,
+    "n_iter": 320,
+    "reconstruction_err": 910.3917236328125
+  },
+  "scale_stats": {
+    "median": 16.609477996826172,
+    "mean": 17.461581009505554,
+    "min": 3.4569084644317627,
+    "max": 5027.20166015625
+  },
+  "global_shift": 0.0
+}

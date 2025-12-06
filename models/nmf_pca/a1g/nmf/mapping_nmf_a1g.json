@@ -1,0 +1,20 @@
+{
+  "component_to_peak": {
+    "2": "a1g_charged",
+    "0": "a1g_discharged",
+    "1": "eg",
+    "3": "__background__"
+  },
+  "peak_centers": {
+    "2": 609.9087524414062,
+    "0": 530.1173706054688,
+    "1": 460.49542236328125
+  },
+  "region": "a1g",
+  "method": "nmf",
+  "lower_clip": 200.0,
+  "upper_clip": 800.0,
+  "input_len": 768,
+  "scaler_percentile": 95.0,
+  "shift_strategy": "per_spectrum_min"
+}

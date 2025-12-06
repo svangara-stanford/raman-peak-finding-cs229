@@ -1,0 +1,24 @@
+{
+  "component_to_peak": {
+    "0": "d",
+    "3": "g",
+    "4": "u1",
+    "2": "u2",
+    "5": "u3",
+    "1": "__background__"
+  },
+  "peak_centers": {
+    "0": 1332.55126953125,
+    "3": 1592.9619140625,
+    "4": 1181.231689453125,
+    "2": 1510.8504638671875,
+    "5": 1567.1553955078125
+  },
+  "region": "carbon",
+  "method": "nmf",
+  "lower_clip": 800.0,
+  "upper_clip": 2000.0,
+  "input_len": 1024,
+  "scaler_percentile": 95.0,
+  "shift_strategy": "per_spectrum_min"
+}

@@ -1,0 +1,21 @@
+method,region,peak,original_peak_name,nmse_height,nmse_width
+bayesian,carbon,d,D,0.0,0.0
+bayesian,carbon,g,G,0.0,0.0
+bayesian,carbon,u1,U1,0.0,0.0
+bayesian,carbon,u2,U2,0.0,0.0
+bayesian,carbon,u3,U3,0.0,0.0
+bayesian,a1g,a1g_c,A1g (charged),0.0,0.0
+bayesian,a1g,a1g_d,A1g (discharged),0.0,0.0
+bayesian,a1g,eg,Eg,0.0,0.0
+em,carbon,d,D,0.0,0.0
+em,carbon,g,G,0.0,0.0
+em,carbon,u1,U1,0.0,0.0
+em,carbon,u2,U2,0.0,0.0
+em,carbon,u3,U3,0.0,0.0
+em,a1g,eg,Eg,0.0,0.0
+nmf,carbon,d,D,0.0,0.1333181681725115
+nmf,carbon,g,G,0.0,0.01608737348490165
+nmf,carbon,u1,U1,0.0,0.24458718978782282
+nmf,carbon,u2,U2,0.0,0.0
+nmf,carbon,u3,U3,0.0,0.06071094514341401
+nmf,a1g,eg,Eg,0.0,0.20840454444266954

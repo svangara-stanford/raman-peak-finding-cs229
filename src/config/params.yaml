@@ -1,0 +1,43 @@
+# src/config/params.yaml
+data_dir: "../../data/"
+x_scale_path: "../../data/x-scale.txt"
+time_file_pattern: "{:d}.txt"
+output_dir: "../../output/"       
+
+# Preprocessing parameters
+smoothing_window: 5
+baseline_order: 2
+
+# Savitzky-Golay smoothing parameters
+savgol_window_length: 71
+savgol_polyorder: 2
+
+# Bayesian peak detection parameters
+bayesian_peak_finding:
+  include_bayesian_baseline: false     # ALS already applied
+  baseline_spline_knots: 20
+  baseline_lambda: 1.0e5
+  n_iter: 6000
+  burn_in: 3000
+  thin: 5
+  seed: 123
+  default_pi: 0.5
+  sigma_a: null   # if null, inferred via MAD(intensity)
+  a0: 2.0
+  b0: null        # if null, inferred via MAD^2
+  proposal_mu_sd: 0.8
+  proposal_logfwhm_sd: 0.15
+
+# New model configuration
+model:
+  use_pseudo_voigt: true        # if false → pure Lorentzian
+  use_global_scale: true        # multiplicative scale on peak sum
+  background:
+    type: pspline               # "none" or "pspline"
+    knots: 8
+    degree: 3
+    tau: 1000.0                 # larger = smoother
+
+likelihood:
+  dist: student_t               # "gaussian" or "student_t"
+  nu: 5.0

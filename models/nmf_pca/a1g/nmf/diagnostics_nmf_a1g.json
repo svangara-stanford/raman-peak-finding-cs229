@@ -1,0 +1,19 @@
+{
+  "method": "nmf",
+  "region": "a1g",
+  "n_components": 4,
+  "input_len": 768,
+  "n_samples": 102600,
+  "diagnostics": {
+    "reconstruction_mse": 0.044367868453264236,
+    "n_iter": 98,
+    "reconstruction_err": 1867.3260498046875
+  },
+  "scale_stats": {
+    "median": 5.2898268699646,
+    "mean": 7.858895197891817,
+    "min": 0.9586150646209717,
+    "max": 4778.60546875
+  },
+  "global_shift": 0.0
+}

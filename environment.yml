@@ -1,0 +1,31 @@
+# environment.yml
+name: raman-linescan
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - numpy>=1.23
+  - scipy>=1.9
+  - pandas>=1.5
+  - xarray>=2023.2
+  - matplotlib>=3.6
+  - seaborn      # for quick-look plots
+  - pyyaml>=6.0
+  - lmfit>=1.1
+  - scikit-image # spatial-mapping utilities
+  - scikit-learn>=1.2  # for sparse decomposition
+  - pywavelets>=1.4    # for wavelet analysis
+  - opencv>=4.8        # for video generation
+  - tqdm>=4.66         # for progress bars
+  - pytest             # for testing
+  - pip
+  - pip:
+      - peakutils>=1.3.5
+      - torch           # for VAE and amortized Bayes models
+      - torchvision     # PyTorch vision utilities
+      - torchaudio      # PyTorch audio utilities
+      - pyarrow         # for parquet file I/O
+      - fastparquet     # alternative parquet backend

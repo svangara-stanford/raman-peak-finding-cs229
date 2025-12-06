@@ -1,0 +1,7 @@
+method,region,avg_nmse_height,avg_nmse_width
+bayesian,carbon,0.0,0.0
+bayesian,a1g,0.0,0.0
+em,carbon,0.0,0.0
+em,a1g,0.0,0.0
+nmf,carbon,0.0,0.09094073531772999
+nmf,a1g,0.0,0.20840454444266954
