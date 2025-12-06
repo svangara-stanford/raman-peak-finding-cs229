@@ -393,4 +393,6 @@ sbatch tools/slurm/calculate_reconstruction_nmse_array.sh
 sbatch tools/slurm/aggregate_nmse_recon.sh
 ```
 
+## Acknowledgements
 
+The author would like to acknowledge Cursor for programming and code development support. 
